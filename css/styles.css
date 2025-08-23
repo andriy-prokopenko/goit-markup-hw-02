@@ -119,6 +119,10 @@ background-color: #404bbf;
   color: #2e2f42;
 }
 
+.team-item {
+background-color:#fff;
+} 
+
 .headline-team-tree {
   font-weight: 500;
   font-size: 20px;
